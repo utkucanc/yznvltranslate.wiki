@@ -9,7 +9,7 @@
 
 ## 🌍 Dil / Language
 
-- 🇹🇷 **[Türkçe Kullanım Kılavuzu](../../wiki/TR‐Wiki)**
+- 🇹🇷 **[Türkçe Kullanım Kılavuzu](https://github.com/utkucanc/yznvltranslate/wiki/EN%E2%80%90Wiki)**
 - 🇬🇧 **[English User Guide](https://github.com/utkucanc/yznvltranslate/wiki/EN%E2%80%90Wiki)**
 
 ---
