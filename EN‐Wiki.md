@@ -31,6 +31,38 @@ You can download both from: **https://github.com/utkucanc/yznvltranslate/release
 ![alt](https://github.com/utkucanc/yznvltranslate/blob/main/wikiimg/1.png?raw=true)
 
 When the program opens for the first time, it displays a short loading screen; this means the program is preparing in the background, not freezing.
+### Running from Source Code (Optional — for developers)
+
+If you'd rather run the app directly from source instead of using the pre-built ZIP/MSI (for example, to always have the latest code, or to modify something yourself), you'll need [[Git](https://git-scm.com/downloads)](https://git-scm.com/downloads) and [[Python 3.13](https://www.python.org/downloads/)](https://www.python.org/downloads/) installed first. When installing Python, make sure to check the **"Add Python to PATH"** box on the first setup screen — otherwise the commands below won't work.
+
+1. **Clone the repository** — open a terminal (Command Prompt / PowerShell / Terminal) anywhere you'd like the project folder to be created, and run:
+   ```bash
+   git clone https://github.com/utkucanc/yznvltranslate.git
+   ```
+   This downloads the full project into a new `yznvltranslate` folder.
+
+2. **Move into the project folder:**
+   ```bash
+   cd yznvltranslate
+   ```
+
+3. **Install the required libraries:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+   This reads the `requirements.txt` file and automatically downloads everything the app needs. It can take a minute or two the first time — just wait for it to finish.
+
+4. **Launch the app:**
+   ```bash
+   python main_window.py
+   ```
+```bash
+   or use start.bat
+   ```
+
+   A black terminal window will stay open in the background while the app runs — this is normal (see Section 14 for details) and can be minimized, just don't close it.
+
+> Tip: The next time you want to run the app, you don't need to `git clone` or `pip install` again — just open a terminal in the `yznvltranslate` folder and run `python main_window.py`. Re-run `pip install -r requirements.txt` only if you pull new updates and the app complains about a missing dependency, and use `git pull` inside the folder to update to the latest version from GitHub.
 
 ---
 
